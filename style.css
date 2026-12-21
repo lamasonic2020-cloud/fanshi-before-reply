@@ -261,3 +261,4 @@ details[open] summary{color:var(--red)}
 @media(max-width:740px){nav a.courseLink{display:flex}.bar{gap:10px}nav{gap:14px}.brand{letter-spacing:.08em}}
 @media(max-width:360px){nav a.courseLink{display:none}}
 .solo>.insight{margin:22px 0 26px}.offer .note{margin:18px 0;color:var(--text)}
+.brand img{width:40px;height:40px} @media(max-width:640px){body header .bar .brand img{width:33px;height:33px;flex:none}}
