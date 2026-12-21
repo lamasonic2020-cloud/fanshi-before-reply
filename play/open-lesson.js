@@ -2,7 +2,7 @@
 (async () => {
  const slot='before-reply.lesson.v1';
  const hash=location.hash;
- const incoming=hash.match(/^#go\/(1[0-4]|[0-9])\/([A-Za-z0-9_-]{32})$/);
+ const incoming=hash.match(/^#go\/(1[0-4]|[0-9])\/([A-Za-z0-9_-]{32})(?:\/(read\/[1-7]\/(?:care|return|status|action)|library|help))?$/);
  const shell=document.querySelector('#app');
  const show=(title,text,retry=false)=>{
   document.body.classList.remove('loading');
@@ -38,7 +38,7 @@
  }
  if(incoming){
   try{sessionStorage.setItem(slot,label)}catch{}
-  history.replaceState(null,'',location.pathname+'#play/'+incoming[1]);
+  history.replaceState(null,'',location.pathname+'#'+(incoming[3]||'play/'+incoming[1]));
  }
  const course=document.createElement('script');
  course.textContent=source;
