@@ -20,7 +20,7 @@
  if(!window.crypto?.subtle){show('換個瀏覽器試試。','請用新版 Safari、Chrome 或 Edge 重新開啟 Skool 課內連結。');return}
  let packet;
  try{
-  const response=await fetch('./course-e21d27f851b5.bin',{referrerPolicy:'no-referrer'});
+  const response=await fetch('./course-cea32a560b96.bin',{referrerPolicy:'no-referrer'});
   if(!response.ok)throw Error();
   packet=await response.arrayBuffer();
  }catch{
