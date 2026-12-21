@@ -85,7 +85,8 @@ function access(){
  ${row(toSkool(),link('course','看七天課表','outline'))}
  <ol class="syllabus"><li><span>試玩</span><div><strong>先選最讓妳猶豫的一句話</strong><p>試著回一次，換個選項再看看。這裡的練習不會送出任何訊息。</p></div></li>
  <li><span>開課</span><div><strong>在「壞男の臥底」找到《回訊之前》</strong><p>課程開放後，從 Skool Classroom 進入第 00 頁。購課、付款與課程權限都由 Skool 處理。</p></div></li>
- <li><span>互動</span><div><strong>從第一幕開始</strong><p>點「進入聊天室」，看看對方可能怎麼接。也可以倒帶試另一個決定，最後帶走自己的行動卡。</p></div></li></ol>
+ <li><span>互動</span><div><strong>從第一幕開始</strong><p>點「進入聊天室」，看看對方可能怎麼接。也可以倒帶試另一個決定，最後帶走自己的行動卡。</p></div></li>
+ <li><span>課內</span><div><strong>帶走妳的關係報告</strong><p>下載兩頁 PDF，回看七天裡做過的決定。下次收到看不懂的訊息，打開渣男話術 AI 翻譯官，試試溫柔問、講界線或先不回。</p></div></li></ol>
  ${link('scenes','回到免費試玩','outline')}`)
 }
 function help(){

@@ -2,7 +2,7 @@
 (async () => {
  const slot='before-reply.lesson.v1';
  const hash=location.hash;
- const incoming=hash.match(/^#go\/(1[0-4]|[0-9])\/([A-Za-z0-9_-]{32})(?:\/(read\/[1-7]\/(?:care|return|status|action)|library|help))?$/);
+ const incoming=hash.match(/^#go\/(1[0-4]|[0-9])\/([A-Za-z0-9_-]{32})(?:\/(read\/[1-7]\/(?:care|return|status|action)|library|help|report|translate))?$/);
  const shell=document.querySelector('#app');
  const show=(title,text,retry=false)=>{
   document.body.classList.remove('loading');
@@ -20,7 +20,7 @@
  if(!window.crypto?.subtle){show('換個瀏覽器試試。','請用新版 Safari、Chrome 或 Edge 重新開啟 Skool 課內連結。');return}
  let packet;
  try{
-  const response=await fetch('./course-b2bd04ed6847.bin',{referrerPolicy:'no-referrer'});
+  const response=await fetch('./course-e21d27f851b5.bin',{referrerPolicy:'no-referrer'});
   if(!response.ok)throw Error();
   packet=await response.arrayBuffer();
  }catch{
