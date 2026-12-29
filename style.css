@@ -262,3 +262,29 @@ details[open] summary{color:var(--red)}
 @media(max-width:360px){nav a.courseLink{display:none}}
 .solo>.insight{margin:22px 0 26px}.offer .note{margin:18px 0;color:var(--text)}
 .brand img{width:40px;height:40px} @media(max-width:640px){body header .bar .brand img{width:33px;height:33px;flex:none}}
+
+/* Course introduction */
+.hero .incoming{top:auto;bottom:12%;left:21%}
+.promo{padding:46px 0 68px;border-top:1px solid var(--line)}
+.promo h2{margin-top:10px}
+.promo p{margin:14px 0;max-width:48em}
+.promo .actions{margin:24px 0}
+.promo .syllabus{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;margin:30px 0 24px;border-bottom:1px solid var(--line)}
+.promo .syllabus li{grid-template-columns:2em 1fr;align-items:baseline}
+.promo .syllabus span{font-weight:700;font-variant-numeric:tabular-nums}
+.tile img,.tile:hover img{transform:none}
+.tile:hover h3{color:inherit}
+.tile h3{text-wrap:balance}
+.tile{cursor:default}
+.inside{border-top:1px solid var(--line);padding-top:40px;margin-top:46px}
+@media(max-width:900px){.promo .syllabus{grid-template-columns:1fr}}
+@media(max-width:720px){
+ .hero .incoming{left:6%;bottom:16%}
+ .hero .incoming small{font-size:.75rem}
+ .promo{padding:32px 0}
+ .promo .syllabus li{gap:7px;padding:13px 0}
+ .bar nav a.topClass{display:flex}
+ .intro .actions{gap:8px}
+ .intro .actions a{padding-inline:12px}
+}
+@media(max-width:380px){.hero .incoming span{font-size:.825rem}.intro .actions a{padding-inline:8px}}
